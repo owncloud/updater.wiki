@@ -3,10 +3,10 @@
 ## All versions
 > Make sure that your web server has write access to the following files and directories:
 
-means that the files from this list can not be changed by PHP. Change the owner for all files from this list to **www-data** or user that is used to run your web server.
+Means that the files from this list can not be changed by PHP. Change the owner for all files from this list to **www-data** or user that is used to run your web server.
 
 ## ownCloud 8.x
-Blank page means that you have some apps from previous installation that are not compatible with OC8. Start with moving contacts and calendar app outside of your apps directory
+Blank page means that you have some apps from previous installation that are not compatible with OC8. Start with moving **contacts** and **calendar** app outside of your apps directory
 
 
 ## ownCloud 7.x
