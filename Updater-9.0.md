@@ -13,6 +13,6 @@ sudo -u wwwrun php application.php
 
 ## FAQ
 Q. I want create checkpoints on a daily basis  
-A. Add to your server crontab something like that
+A. Add to your server crontab something like that  
 ` 2 15 * * * sudo -u wwwrun php /path/to/owncloud/updater/application.php upgrade:checkpoint --create > /dev/null 2>&1`
 
