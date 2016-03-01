@@ -7,6 +7,7 @@ sudo -u wwwrun php application.php
 ```
 
 ## Web UI usage
+0. Check whether `update notification` app is enabled.
 1. Browse to the admin page
 2. Click the 'Open Updater' button
 3. Follow the steps
